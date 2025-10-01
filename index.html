@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="so" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DR. ELMI — Dhaqtarka kilyaha iyo kaadi mareenka. Talo caafimaad iyo adeegyo caafimaad oo la xiriira nephrology & urology.">
+  <title>DR ELMI — Health & Wellness</title>
+  <style>
+   
+   /* SOCIAL ROW */
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.social-link {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-link svg {
+  width: 28px;
+  height: 28px;
+  fill: #fff;
+}
+
+/* COLORS */
+.social-link[aria-label="Facebook"] { background:#1877f2; }
+.social-link[aria-label="YouTube"] { background:#ff0000; }
+.social-link[aria-label="WhatsApp"] { background:#25d366; }
+.social-link[aria-label="Call"] { background:#9b59b6; }
+
+/* HOVER ANIMATION */
+.social-link:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* PULSE EFFECT */
+.social-link::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  border:2px solid rgba(255,255,255,0.4);
+  animation:pulse 2.6s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  70% { transform: scale(1.6); opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* OPTIONAL LABELS */
+.social-labels {
+  margin-top:10px;
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  font-size:13px;
+  font-weight:600;
+  color:#444;
+}
+/* Container */
+  .social-row {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: center; /* center horizontally; change to flex-start if needed */
+    padding: 18px;
+    background: transparent;
+  }
+
+  /* Each icon link */
+  .social-link {
+    display: inline-grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #111;       /* circle color (dark) */
+    box-shadow: 0 6px 0 rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.10);
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease, background 160ms;
+    outline: none;
+  }
+
+  /* icon size + color */
+  .social-link svg {
+    width: 24px;
+    height: 24px;
+    fill: #fff;             /* icon color (white) */
+    display: block;
+  }
+
+  /* Hover / focus */
+  .social-link:hover,
+  .social-link:focus {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 18px rgba(0,0,0,0.18);
+    background: #000; /* slightly darker on hover */
+  }
+
+  /* small label under icons (optional) */
+  .social-labels {
+    display:flex;
+    gap: 10px;
+    justify-content:center;
+    margin-top:8px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    font-size: 13px;
+    color: #222;
+  }
+
+  /* responsive: reduce spacing on small screens */
+  @media (max-width:420px){
+    .social-row { gap: 10px; padding: 12px; }
+    .social-link { width:48px; height:48px; }
+    .social-link svg { width:20px; height:20px; }
+  }
+   
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      background: linear-gradient(160deg,var(--bg1),var(--bg2));
+      color:#111;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+  
+    .container{max-width:960px;margin:0 auto;padding:20px}
+
+    /* HEADER */
+    header{
+      text-align:center;
+      padding:40px 20px;
+      background: rgba(255,255,255,0.7);
+      border-radius:20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      margin-bottom:30px;
+      position:relative;
+      overflow:hidden;
+    }
+    header::after{
+      content:"";
+      position:absolute;
+      top:-40px;left:-40px;
+      width:200%;height:200%;
+      background:radial-gradient(circle at top left, rgba(255,255,255,0.4), transparent 70%);
+      transform:rotate(25deg);
+    }
+    .avatar{
+      width:120px;height:120px;border-radius:50%;
+      overflow:hidden;margin:0 auto 16px;
+      border:6px solid #fff;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{font-size:28px;margin-bottom:8px;font-weight:700}
+    .subtitle{color:var(--muted);font-size:16px;font-weight:600}
+    .tagline{margin-top:10px;color:#333;font-size:14px}
+
+    /* SOCIALS */
+    .socials{
+      margin-top:18px;
+      display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+    }
+    .socials a{
+      width:60px;height:60px;
+      display:flex;align-items:center;justify-content:center;
+      border-radius:50%;
+      color:#fff;font-size:22px;text-decoration:none;
+      transition:transform .25s ease, box-shadow .25s ease;
+      position:relative;
+    }
+    .socials a:hover{transform:translateY(-6px) scale(1.05);box-shadow:0 8px 18px rgba(0,0,0,0.2)}
+    .fb{background:var(--accent-fb)}
+    .yt{background:var(--accent-yt)}
+    .wa{background:var(--accent-wa)}
+    .ph{background:var(--accent-ph)}
+    .socials a::after{
+      content:"";
+      position:absolute;inset:0;
+      border-radius:50%;
+      border:2px solid rgba(255,255,255,0.4);
+      animation:pulse 2.8s infinite;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1);opacity:1}
+      70%{transform:scale(1.6);opacity:0}
+      100%{opacity:0}
+    }
+
+    /* CONTACTS */
+    .contacts{
+      margin-top:16px;
+      display:flex;flex-wrap:wrap;justify-content:center;gap:10px;
+    }
+    .contact-pill{
+      background:var(--panel);
+      padding:10px 14px;
+      border-radius:12px;
+      font-weight:600;
+      border:1px solid rgba(0,0,0,0.05);
+    }
+
+    /* GALLERY */
+    h2.section-title{margin:28px 0 12px;font-size:20px;text-align:center}
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+    }
+    .card{
+      background:var(--panel);
+      border-radius:14px;padding:10px;
+      box-shadow: 0 10px 30px rgba(10,20,10,0.05);
+      cursor:pointer; overflow:hidden; position:relative;
+      transition:transform .2s;
+    }
+    .card:hover{transform:translateY(-6px)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;display:block}
+    .card .meta{padding:8px 4px;font-weight:600;color:var(--muted);font-size:14px}
+    .play{
+      position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,0.5);
+      color:#fff;padding:8px;border-radius:50%;width:44px;height:44px;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+
+    /* MODAL */
+    .modal{
+      position:fixed;inset:0;background:rgba(0,0,0,0.6);
+      display:flex;align-items:center;justify-content:center;
+      z-index:1200;padding:20px;opacity:0;pointer-events:none;transition:opacity .18s ease;
+    }
+    .modal.open{opacity:1;pointer-events:auto}
+    .modal .box{
+      width:100%;max-width:1000px;background:var(--panel);border-radius:12px;overflow:hidden;
+      box-shadow:0 20px 60px rgba(0,0,0,0.35);
+    }
+    .modal .box .media{width:100%;max-height:90vh;background:#000;display:flex;align-items:center;justify-content:center}
+    .modal .close{
+      position:absolute;right:16px;top:16px;background:rgba(255,255,255,0.95);border-radius:8px;padding:8px;font-weight:700;cursor:pointer;
+    }
+    @media(max-width:640px){
+      .avatar{width:90px;height:90px}
+      .modal .box .media{height:320px}
+    }
+
+    footer{margin:30px 0 10px;text-align:center;font-size:13px;color:var(--muted)}
+  </style>
+  <!-- FontAwesome -->
+  <script src="https://kit.fontawesome.com/6e370a6a6a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+     
+    <header role="banner"> 
+      <div class="avatar">
+        <img src="1.jpg" alt="Dr. Elmi">
+      </div>
+      <h1>Health and Wellness — DR. ELMI</h1>
+      <p class="subtitle">Dhaqtarka xanuunada kilyaha iyo kaadi-mareenka</p>
+      <p class="tagline">Talo caafimaad iyo adeegyo daryeel caafimaad oo ku saabsan nephrology & urology.</p>
+
+    <nav class="social-row" aria-label="Social links">
+  <!-- Facebook -->
+  <a class="social-link" 
+     href="https://facebook.com/DrElmiOfficial" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Facebook">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+      <path d="M22 12.07C22 6.49 17.52 2 11.94 2S2 6.49 2 12.07c0 4.99 3.66 9.14 8.44 9.93v-7.03H8.03V12.07h2.41V9.88c0-2.38 1.42-3.69 3.59-3.69 1.04 0 2.13.18 2.13.18v2.34h-1.2c-1.18 0-1.55.74-1.55 1.5v1.82h2.64l-.42 2.93h-2.22v7.03C18.34 21.21 22 17.06 22 12.07z"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a class="social-link" 
+     href="https://youtube.com/@DrElmi" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="YouTube">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+      <path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.98 3.5 12 3.5 12 3.5s-7.98 0-9.4.58A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12C4.02 20.5 12 20.5 12 20.5s7.98 0 9.4-.58a3 3 0 0 0 2.1-2.12A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.8 15.6V8.4l6 3.6-6 3.6z"/>
+    </svg>
+  </a>
+
+  <!-- WhatsApp -->
+  <a class="social-link" 
+     href="https://wa.me/+252615587257" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+      <path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 .02 5.36 .02 12c0 2.12.55 4.09 1.6 5.87L0 24l6.4-1.6A11.94 11.94 0 0 0 12 24c6.63 0 12-5.36 12-12 0-1.94-.44-3.78-1.48-5.52zM12 21.5c-1.64 0-3.2-.44-4.55-1.28l-.33-.2L5 20l.99-2.12-.22-.35A8.03 8.03 0 0 1 3.5 12 8.5 8.5 0 0 1 12 3.5c2.28 0 4.43.89 6.03 2.5A8.49 8.49 0 0 1 20.5 12 8.5 8.5 0 0 1 12 21.5zM17.2 14.4c-.28-.14-1.66-.82-1.92-.91-.26-.09-.45-.14-.64.14-.18.28-.72.91-.88 1.1-.16.18-.32.2-.6.07-.28-.14-1.18-.44-2.25-1.39-.83-.74-1.39-1.66-1.55-1.94-.16-.28-.02-.43.13-.57.14-.14.3-.32.45-.48.15-.16.2-.28.3-.46.1-.18.05-.33-.02-.46-.07-.12-.64-1.54-.88-2.12-.23-.56-.47-.48-.64-.49l-.55-.01c-.18 0-.46.07-.7.33-.24.26-.92.9-.92 2.2 0 1.3.94 2.56 1.07 2.73.13.18 1.85 2.83 4.48 3.86 1.63.62 2.45.67 3.33.56.53-.07 1.66-.68 1.9-1.34.23-.66.23-1.23.16-1.35-.07-.12-.26-.18-.54-.32z"/>
+    </svg> 
+  </a>
+
+  <!-- Phone -->
+  <a class="social-link" 
+     href="tel:+252615587257" 
+     aria-label="Call">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+      <path d="M21.7 16.9l-4-1.7a1 1 0 0 0-1 .2l-2.2 1.8a15.1 15.1 0 0 1-7-7l1.8-2.2a1 1 0 0 0 .2-1l-1.7-4A1 1 0 0 0 7 0H3a1 1 0 0 0-1 1C2 13.3 10.7 22 23 23a1 1 0 0 0 1-1v-4a1 1 0 0 0-.3-.7z"/>
+    </svg>
+  </a>
+</nav>
+
+
+      <!-- Contacts -->
+      <div class="contacts" role="navigation" aria-label="Contacts">
+         <div class="ico">📞</div>
+            <div class="label">+252615587257</div>
+    </header>
+
+    <!-- GALLERY -->
+    <h2 class="section-title">Qaybta Sawirada & Muuqaallada — Dhaqtarka Kilyaha</h2>
+    <p style="color:var(--muted);text-align:center;margin-bottom:20px">Hoos ka daawo sawirro tusaale iyo fiidiyowyo kusaabsan shaqada Dr. Elmi.</p>
+
+    <div class="gallery" id="gallery">
+      <div class="card" onclick="openImage('gallery/kidney1.jpg','Sawir: Kilyaha iyo anatomy')">
+        <img src="3.jpg" alt="Kilyaha - anatomy">
+        <div class="meta">Anatomy kilyaha — sawir sharaxan</div>
+      </div>
+      <div class="card" onclick="openImage('gallery/kidney2.jpg','Sawir: Ultrasound kilyaha')">
+        <img src="2.jpg" alt="Ultrasound">
+        <div class="meta">Ultrasound — baaritaan kilyaha</div>
+      </div>
+      <div class="card" onclick="openVideo('https://www.youtube.com/embed/VIDEO_ID')">
+        <img src="4.jpg" alt="Video: Kidney health">
+        <div class="meta">Video: Sidee loo ilaaliyaa kilyaha?</div>
+        <div class="play">▶</div>
+      </div>
+      <div class="card" onclick="openVideo('https://www.youtube.com/embed/VIDEO_ID2')">
+        <img src="4.jpg" alt="Video: Urinary tract">
+        <div class="meta">Video: Caabuqa kaadi-mareenka (UTI)</div>
+        <div class="play">▶</div>
+      </div>
+    </div>
+
+    <footer>
+      © <strong>DR. ELMI</strong> — Health & Wellness • Dhaqtarka kilyaha iyo kaadi mareenka.
+    </footer>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" role="dialog" aria-hidden="true">
+    <div class="box" role="document">
+      <div style="position:relative;">
+        <div class="close" onclick="closeModal()">X</div>
+        <div class="media" id="modalMedia"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const modal=document.getElementById('modal');
+  const modalMedia=document.getElementById('modalMedia');
+  function openImage(src,title=''){
+    modalMedia.innerHTML='<img src="'+src+'" style="max-width:100%;max-height:90vh;object-fit:contain" alt="'+(title||'Image')+'">';
+    openModal();
+  }
+  function openVideo(embedUrl){
+    modalMedia.innerHTML='<iframe src="'+embedUrl+'?autoplay=1" width="100%" height="100%" frameborder="0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+    openModal();
+  }
+  function openModal(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');}
+  function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');modalMedia.innerHTML='';}
+  modal.addEventListener('click',(e)=>{if(e.target===modal) closeModal();});
+  document.addEventListener('keydown',(e)=>{if(e.key==='Escape') closeModal();});
+</script>
+</body>
+</html>
